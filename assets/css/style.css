@@ -1,0 +1,193 @@
+body {
+            overflow-x: hidden;
+            background-color: #fafafa;
+            font-family: "Plus Jakarta Sans", sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .font-display {
+            font-family: "Cormorant Garamond", serif;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #059654;
+            border-radius: 999px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #065f38;
+        }
+
+        .reveal-up,
+        .reveal-left,
+        .reveal-right {
+            opacity: 0;
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal-up {
+            transform: translateY(50px);
+        }
+
+        .reveal-left {
+            transform: translateX(-50px);
+        }
+
+        .reveal-right {
+            transform: translateX(50px);
+        }
+
+        .reveal-up.active,
+        .reveal-left.active,
+        .reveal-right.active {
+            opacity: 1;
+            transform: translate(0);
+        }
+
+        .delay-100 {
+            transition-delay: 100ms;
+        }
+
+        .delay-200 {
+            transition-delay: 200ms;
+        }
+
+        .delay-300 {
+            transition-delay: 300ms;
+        }
+
+        .slide {
+            opacity: 0;
+            visibility: hidden;
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            transition: opacity 1.2s ease-in-out, visibility 1.2s ease-in-out;
+        }
+
+        .slide.active {
+            opacity: 1;
+            visibility: visible;
+            z-index: 10;
+        }
+
+        .slide-bg {
+            transform: scale(1.05);
+            transition: transform 6s ease-out;
+        }
+
+        .slide.active .slide-bg {
+            transform: scale(1);
+        }
+
+        .slide.active .hero-tag {
+            animation: fadeUp 0.8s ease-out 0.2s both;
+        }
+
+        .slide.active .hero-title {
+            animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) 0.4s both;
+        }
+
+        .slide.active .hero-desc {
+            animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) 0.6s both;
+        }
+
+        .slide.active .hero-btn {
+            animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        #navbar {
+            transition: all 0.35s ease;
+        }
+
+        .nav-scrolled {
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            padding-top: 1rem !important;
+            padding-bottom: 1rem !important;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .service-card {
+            overflow: hidden;
+        }
+
+        .service-card .card-img {
+            transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .service-card:hover .card-img {
+            transform: scale(1.08);
+        }
+
+        .service-card .card-overlay {
+            background: linear-gradient(to top,
+                    rgba(2, 60, 34, 0.95) 0%,
+                    rgba(2, 60, 34, 0.4) 50%,
+                    transparent 100%);
+            transition: all 0.5s ease;
+        }
+
+        .service-card:hover .card-overlay {
+            background: linear-gradient(to top,
+                    rgba(2, 60, 34, 0.98) 0%,
+                    rgba(2, 60, 34, 0.8) 60%,
+                    rgba(2, 60, 34, 0.4) 100%);
+        }
+
+        .service-card .card-content {
+            transform: translateY(20px);
+            transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .service-card:hover .card-content {
+            transform: translateY(0);
+        }
+
+        .service-card .card-desc {
+            opacity: 0;
+            transition: opacity 0.45s ease 0.1s;
+        }
+
+        .service-card:hover .card-desc {
+            opacity: 1;
+        }
+
+        .pattern-dots {
+            background-image: radial-gradient(#059654 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        .logo-img {
+            transition: transform 0.3s ease;
+        }
+
+        .group:hover .logo-img {
+            transform: scale(1.06);
+        }

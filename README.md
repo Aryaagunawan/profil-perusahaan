@@ -1,0 +1,2 @@
+# MIGAS Website (Clean Structure)
+
